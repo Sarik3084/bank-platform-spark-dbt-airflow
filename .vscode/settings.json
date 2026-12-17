@@ -1,0 +1,11 @@
+{
+  "notebook.editorOptionsCustomizations": {
+    "editor.quickSuggestions": false,
+    "editor.suggestOnTriggerCharacters": false,
+    "editor.inlineSuggest.enabled": false
+  },
+  "github.copilot.enable": {
+    "*": true,
+    "python": false
+  }
+}

@@ -1,0 +1,9 @@
+bank_dbt:
+  target: dev
+  outputs:
+    dev:
+      type: spark
+      method: session
+      schema: dbt_dev
+      host: NA
+      threads: 1
